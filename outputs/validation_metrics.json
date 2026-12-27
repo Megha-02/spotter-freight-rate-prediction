@@ -1,0 +1,22 @@
+[
+  {
+    "fold": "Jan-Jun train / Jul-Aug validate",
+    "train_rows": 28806,
+    "validation_rows": 9671,
+    "best_iteration": 98,
+    "mae": 151.02342339005943,
+    "rmse": 627.1497541203534,
+    "r2": 0.8229840979792541,
+    "wape_pct": 6.352483054064445
+  },
+  {
+    "fold": "Jan-Aug train / Sep-Oct validate",
+    "train_rows": 38477,
+    "validation_rows": 9523,
+    "best_iteration": 342,
+    "mae": 118.31856651433402,
+    "rmse": 637.0968351913003,
+    "r2": 0.8257101809985539,
+    "wape_pct": 4.945497634360574
+  }
+]
